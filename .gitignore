@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# Local environment variables
+.env
+
+# Build outputs
+dist/
+build/
